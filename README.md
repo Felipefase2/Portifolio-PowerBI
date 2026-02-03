@@ -1,22 +1,60 @@
-# Portifolio-PowerBI
+# Portifolio - PowerBI
 
-# Título do projeto: [Nome]
+# Título do projeto: Analise Financeira
 
 ## 💡 Resumo do projeto
 
-[Uma breve descrição do projeto, seu objetivo principal e os resultados mais relevantes. Pense em um tweet: conciso e impactante.]
+Dashboard interativo desenvolvido para analisar receitas, custos, impostos e lucro, com foco na margem de lucro por cidade e evolução mensal dos resultados. 
+
+O projeto permite identificar cidades mais rentáveis, meses críticos e oportunidades de otimização financeira, apoiando decisões estratégicas baseadas em dados.
 
 ## ❓ Problema de negócio / contexto
 
-[Descreva o problema ou a pergunta de negócio que este projeto se propôs a resolver. Qual era a dor? Qual o cenário?]
+A organização precisava entender onde e quando o dinheiro realmente gera lucro. Apesar de um volume elevado de recebimentos, não havia clareza sobre:
 
-## 📊 Dados utilizados
+Quais cidades apresentavam melhor margem de lucro
+Impacto dos custos e impostos no resultado final
+Evolução mensal do lucro e períodos de prejuízo
+Volume e comportamento das movimentações financeiras (ex.: MB Way)
 
-[Onde você encontrou os dados? Qual o tamanho do dataset? Houve algum tratamento inicial necessário?]
+A ausência dessa visão dificultava decisões como expansão geográfica, corte de custos e priorização de canais de pagamento.
+
+## 📊 Dados utilizado
+
+Fonte dos dados: Base financeira interna (dados simulados para fins analíticos)
+Período analisado: Janeiro a Dezembro
+Volume:
+2.725 movimentações financeiras
+Dados agregados por mês, cidade, banco e método de pagamento
+Tratamento dos dados:
+Limpeza de valores nulos e inconsistentes
+Padronização de datas e categorias
+Criação de métricas derivadas (lucro, margem, variação mensal)
+
 
 ## 🛠️ Metodologia e ferramentas
 
-[Explique o passo a passo da sua análise. Quais ferramentas você utilizou (Python, SQL, Power BI, Excel, etc.)? Quais bibliotecas ou pacotes foram essenciais? Quais técnicas de análise foram aplicadas (análise exploratória, modelagem preditiva, etc.)?]
+
+01 
+PREPARAÇÃO DOS DADOS
+
+VISUALIZAÇÃO E STORYTELLING
+
+Limpeza, normalização e criação de medidas
+
+Construção de indicadores e gráficos interativos
+
+
+04
+
+MODELAGEM ANALÍTICA
+
+VALIDAÇÃO DE INSIGHTS
+
+Comparação entre cidades, meses e métodos de pagamento
+
+Cálculo de lucro, margem de lucro e variações mensais
+
 
 ## 📈 Principais insights e resultados
 
